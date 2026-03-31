@@ -84,6 +84,5 @@ Implementing **AdamW** from the base `Optimizer` class was a masterclass in stat
 ## 🙏 Ackowledgements
 
 - Stanford University CS336: A profound thank you to the course instructors and material for the guidance and motivation required to implement these complex systems from the ground up.
-- Xuying Li: For the excellent recommendation of the CS336 curriculum.
 
 License: MIT
